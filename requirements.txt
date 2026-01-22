@@ -1,0 +1,26 @@
+# GUI Framework
+customtkinter>=5.2.0
+Pillow>=10.0.0
+
+# System Monitoring
+psutil>=6.0.0
+
+# Charts
+matplotlib>=3.8.0
+
+# File Scanning
+xxhash>=3.4.0
+
+# Utilities
+humanize>=4.9.0
+appdirs>=1.4.4
+darkdetect>=0.8.0
+
+# Platform-specific (Windows)
+pywin32>=306; sys_platform=='win32'
+
+# Platform-specific (macOS)
+pyobjc-framework-Cocoa>=10.0; sys_platform=='darwin'
+
+# Development
+pyinstaller>=6.0.0
